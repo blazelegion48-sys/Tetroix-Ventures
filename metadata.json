@@ -1,0 +1,6 @@
+{
+  "name": "Tetroix Ventures",
+  "description": "Information built for focus. Clean report synthesis built by a focused two-person team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
